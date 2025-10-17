@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.orqa{
+   width: 1440px;
+   height: 1508px;
+padding: 35px;
+
+}
+.qora{
+ width: 1440px;
+ height: 70px;
+ padding: 15px 100px;
+ gap: 10px;
+ background: #282829;
+}
+.ichkari{
+    width: 1240px;
+height: 40px;
+color: white;
+display: flex;
+gap: 817px;
+}
+.dumalo{
+    background-color: white;
+    border-radius: 100px;
+    width: 40px;
+    height: 40px;
+    
+}
+h1{
+    text-align: center;
+}
+.ong{
+    display: flex;
+    gap: 30px;
+}
+.box{
+  width: 1240;
+  height: 852;
+  top: 484px;
+  left: 100px;
+  gap: 60px;
+ padding: 100px 484px 100px 172px;
+ display: flex;
+}
